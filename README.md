@@ -1,4 +1,4 @@
------Brand Data Analysis & Visualization Project-----
+                                                       -----Brand Data Analysis & Visualization Project-----
 
 ---Project Overview
    This project focuses on data cleaning, preprocessing, exploratory data analysis (EDA), statistical analysis, and visualization of an e-commerce brand dataset.
@@ -108,7 +108,7 @@ Price prediction
 Recommendation systems
 Sales forecasting
 
------Sentiment Analysis using NLP (Python)----
+                                                     -----Sentiment Analysis using NLP (Python)-----
 --- Project Overview
 This project performs Sentiment Analysis and Emotion Detection on social media text data using Natural Language Processing (NLP) techniques.
 It classifies user opinions into Positive, Negative, or Neutral and also identifies emotions such as joy, sadness, anger, and fear.
